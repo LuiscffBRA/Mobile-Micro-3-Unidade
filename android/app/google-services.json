@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365671245716",
+    "project_id": "carros-unidade3",
+    "storage_bucket": "carros-unidade3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365671245716:android:f0964ad8f79a38bfebd181",
+        "android_client_info": {
+          "package_name": "com.example.carro_unidade_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVMLZ1YV6cx5GlskK66sdmb6VZ2p7nBss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
